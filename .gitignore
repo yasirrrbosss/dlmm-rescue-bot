@@ -1,0 +1,17 @@
+# Rahasia — JANGAN PERNAH commit private key
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Logs & misc
+*.log
+npm-debug.log*
+.DS_Store
+
+# Keypair files (kalau pakai format id.json)
+*.json
+!package.json
+!package-lock.json
